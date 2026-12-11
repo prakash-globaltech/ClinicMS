@@ -11,6 +11,7 @@ namespace SMS.Controllers
         public HomeController(ILogger<HomeController> logger)
         {
             _logger = logger;
+            Console.WriteLine("HomeController created");
         }
 
         public IActionResult Index()
